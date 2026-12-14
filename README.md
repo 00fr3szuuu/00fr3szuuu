@@ -21,8 +21,6 @@
 
 ## ⚡ O mnie
 
-<img align="right" width="230" src="https://imgur.com/2JpH6fZ.png" alt="Minecraft coding" />
-
 ```java
 public class Freszu {
 
@@ -40,8 +38,6 @@ public class Freszu {
     String funFact  = "moje pluginy działają na wielu topowych serwerach w Polsce";
 }
 ```
-
-<br clear="right">
 
 > [!NOTE]
 > 🚀 **FastCode** to społeczność programistyczna Minecraft, którą założyłem i rozwijam jako główny DEV  
@@ -110,7 +106,7 @@ public class Freszu {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=00fr3szuuu&custom_title=Aktywno%C5%9B%C4%87%20na%20GitHubie&bg_color=0d1117&color=ffffff&line=00b4ff&point=0066ff&area_color=0066ff&title_color=ffffff&area=true&hide_border=true&radius=8" width="100%" alt="Wykres aktywności" />
+<img src="https://streak-stats.demolab.com?user=00fr3szuuu&theme=tokyonight&hide_border=true&background=0d1117&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF&locale=pl&border_radius=10" alt="Statystyki" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/00fr3szuuu/00fr3szuuu/output/github-contribution-grid-snake-dark.svg" />
