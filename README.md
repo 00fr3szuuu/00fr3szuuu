@@ -5,9 +5,9 @@
 <br>
 <br>
 
-<a href="https://discord.gg/fastcode"><img src="./assets/btn-discord.svg" height="56" alt="Discord FastCode" /></a>
-<a href="https://www.youtube.com/@00fr3szuu"><img src="./assets/btn-youtube.svg" height="56" alt="YouTube" /></a>
-<a href="https://hostiwo.pl/r/freszu"><img src="./assets/btn-hostiwo.svg" height="56" alt="Hostiwo.pl" /></a>
+<a href="https://discord.gg/fastcode"><img src="./assets/btn-discord.svg" height="46" alt="Discord FastCode" /></a>
+<a href="https://www.youtube.com/@00fr3szuu"><img src="./assets/btn-youtube.svg" height="46" alt="YouTube" /></a>
+<a href="https://hostiwo.pl/r/freszu"><img src="./assets/btn-hostiwo.svg" height="46" alt="Hostiwo.pl" /></a>
 
 </div>
 
