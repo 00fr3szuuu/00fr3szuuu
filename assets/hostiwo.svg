@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06131a"/>
+      <stop offset="1" stop-color="#062a2c"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00c2a8"/>
+      <stop offset="1" stop-color="#00e0ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#00e0c0" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#00e0c0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#5fffe0" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="round"><rect width="1000" height="250" rx="22"/></clipPath>
+    <style>
+      .shine { animation: shine 3.5s ease-in-out infinite; }
+      @keyframes shine { 0%,100% { opacity: 0.75; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="250" fill="url(#bg)"/>
+    <rect width="1000" height="250" fill="url(#dots)"/>
+    <circle cx="900" cy="230" r="260" fill="url(#glow)"/>
+    <rect width="6" height="250" fill="url(#teal)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="248.5" rx="21.5" fill="none" stroke="#00c2a8" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <text x="44" y="66" font-size="15" font-weight="700" letter-spacing="4" fill="#3fe6c8">HOSTING, KTÓRY POLECAM</text>
+  <text x="42" y="118" font-size="46" font-weight="800" fill="#ffffff">Hostiwo<tspan fill="url(#teal)">.pl</tspan></text>
+  <text x="44" y="154" font-size="18" fill="#c4dcd9">Najlepszy hosting dla serwerów Minecraft i nie tylko</text>
+  <text x="44" y="180" font-size="18" fill="#c4dcd9">Sprawdzony i w pełni wart mojego polecenia</text>
+
+  <g class="shine" transform="translate(44,198)">
+    <rect width="250" height="36" rx="18" fill="url(#teal)"/>
+    <text x="125" y="24" text-anchor="middle" font-size="15" font-weight="800" fill="#04211f">hostiwo.pl/r/freszu  →</text>
+  </g>
+
+  <g transform="translate(560,34)">
+    <rect width="400" height="84" rx="16" fill="#0a3a38" fill-opacity="0.6" stroke="#00c2a8" stroke-opacity="0.45"/>
+    <text x="24" y="56" font-size="40" font-weight="800" fill="url(#teal)">+15%</text>
+    <text x="150" y="38" font-size="16" font-weight="700" fill="#ffffff">do każdej wpłaty na saldo</text>
+    <text x="150" y="62" font-size="15" fill="#a9c9c5">z kodem <tspan font-weight="800" fill="#3fe6c8">FAST</tspan></text>
+  </g>
+
+  <g transform="translate(560,132)">
+    <rect width="400" height="84" rx="16" fill="#0a3a38" fill-opacity="0.6" stroke="#00c2a8" stroke-opacity="0.45"/>
+    <text x="24" y="54" font-size="28" font-weight="800" fill="url(#teal)">EXTRA</text>
+    <text x="150" y="38" font-size="16" font-weight="700" fill="#ffffff">dodatkowa zniżka</text>
+    <text x="150" y="62" font-size="15" fill="#a9c9c5">przy rejestracji z mojego linku</text>
+  </g>
+</svg>

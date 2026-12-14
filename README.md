@@ -1,19 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0066ff,100:00d4ff&height=200&section=header&text=00fr3szuu&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Minecraft%20Plugin%20Developer%20%E2%80%A2%20CEO%20FastCode&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Nagłówek" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=00B4FF&center=true&vCenter=true&width=560&lines=Cze%C5%9B%C4%87%2C+jestem+Jakub+%F0%9F%91%8B;Tworz%C4%99+pluginy+Minecraft+od+7%2B+lat;CEO+%26+g%C5%82%C3%B3wny+DEV+FastCode;Java+%E2%80%A2+Paper+%E2%80%A2+Velocity+%E2%80%A2+Mikroserwisy" alt="Typing SVG" />
+<img src="./assets/header.svg" width="100%" alt="00fr3szuu - Minecraft Plugin Developer, CEO FastCode" />
 
 <br>
-
-<a href="https://discord.gg/fastcode"><img src="https://img.shields.io/badge/Discord-FastCode-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://www.youtube.com/@00fr3szuu"><img src="https://img.shields.io/badge/YouTube-00fr3szuu-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://hostiwo.pl/r/freszu"><img src="https://img.shields.io/badge/Hosting-Hostiwo.pl-00C2A8?style=for-the-badge&logo=serverless&logoColor=white" alt="Hostiwo" /></a>
-
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=00fr3szuuu&label=Odwiedziny&color=0066ff&style=flat-square" alt="Licznik odwiedzin" />
-<a href="https://wakatime.com/@b665d1c4-43b1-4b9a-8376-b43adb7f7691"><img src="https://wakatime.com/badge/user/b665d1c4-43b1-4b9a-8376-b43adb7f7691.svg?style=flat-square" alt="WakaTime" /></a>
+<a href="https://discord.gg/fastcode"><img src="https://cdn.simpleicons.org/discord/5865F2" height="20" alt="" />&nbsp;<b>Discord FastCode</b></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.youtube.com/@00fr3szuu"><img src="https://cdn.simpleicons.org/youtube/FF0000" height="20" alt="" />&nbsp;<b>YouTube</b></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://hostiwo.pl/r/freszu"><img src="https://cdn.simpleicons.org/serverfault/00C2A8" height="20" alt="" />&nbsp;<b>Hostiwo.pl</b></a>
 
 </div>
 
@@ -47,29 +43,7 @@ public class Freszu {
 
 ## 🌐 Hosting, który polecam
 
-<table>
-<tr>
-<td>
-
-### 🖥️ [Hostiwo.pl](https://hostiwo.pl/r/freszu)
-
-**Najlepszy hosting dla serwerów Minecraft i nie tylko** - sprawdzony i w pełni wart mojego polecenia.
-
-| 🎁 Bonus | 💸 Co zyskujesz |
-| :-- | :-- |
-| 🏷️ Kod **`FAST`** przy zakupie serwera | **-15%** zniżki |
-| 💰 Kod **`FAST`** przy wpłacie do salda | **+15%** doładowania |
-| 🔗 Rejestracja z mojego linku | **dodatkowa zniżka** na start |
-
-<div align="center">
-
-<a href="https://hostiwo.pl/r/freszu"><img src="https://img.shields.io/badge/Za%C5%82%C3%B3%C5%BC_konto_z_kodem-FAST-00C2A8?style=for-the-badge&labelColor=0f2027" alt="Załóż konto z kodem FAST" /></a>
-
-</div>
-
-</td>
-</tr>
-</table>
+<a href="https://hostiwo.pl/r/freszu"><img src="./assets/hostiwo.svg" width="100%" alt="Hostiwo.pl - najlepszy hosting dla serwerów Minecraft i nie tylko. +15% do każdej wpłaty na saldo z kodem FAST, dodatkowa zniżka przy rejestracji z mojego linku" /></a>
 
 <br>
 
