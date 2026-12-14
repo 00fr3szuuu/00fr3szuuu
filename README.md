@@ -78,7 +78,7 @@ public class Freszu {
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=00fr3szuuu&theme=tokyonight&hide_border=true&background=0d1117&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF&locale=pl&border_radius=10" alt="Statystyki" />
+<img src="https://streak-stats.demolab.com?user=00fr3szuuu&locale=pl&border_radius=18&background=0B1424&border=1E3A5F&stroke=1E3A5F&ring=00B4FF&fire=00D4FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00B4FF&sideLabels=8FA3BF&dates=5F7391" width="560" alt="Statystyki" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/00fr3szuuu/00fr3szuuu/output/github-contribution-grid-snake-dark.svg" />
@@ -88,4 +88,6 @@ public class Freszu {
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:0066ff,100:0f2027&height=120&section=footer" width="100%" alt="Stopka" />
+<br>
+
+<img src="./assets/footer.svg" width="100%" alt="Dzięki za odwiedziny" />
