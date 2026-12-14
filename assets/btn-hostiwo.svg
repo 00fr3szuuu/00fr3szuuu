@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="64" viewBox="0 0 230 64" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1424"/>
+      <stop offset="1" stop-color="#0d1b33"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00C2A8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00C2A8" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.15" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#00C2A8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00C2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="url(#glow)"/>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+  <g transform="translate(18,14)">
+    <rect width="36" height="36" rx="10" fill="#00C2A8" fill-opacity="0.14"/>
+    <g transform="translate(6,6)">
+    <g fill="#00C2A8">
+      <rect x="2" y="3" width="20" height="5.5" rx="1.6"/>
+      <rect x="2" y="9.5" width="20" height="5.5" rx="1.6"/>
+      <rect x="2" y="16" width="20" height="5.5" rx="1.6"/>
+    </g>
+    <g fill="#06131a">
+      <circle cx="5.5" cy="5.75" r="1"/><circle cx="5.5" cy="12.25" r="1"/><circle cx="5.5" cy="18.75" r="1"/>
+      <rect x="12" y="5" width="7" height="1.5" rx=".75"/><rect x="12" y="11.5" width="7" height="1.5" rx=".75"/><rect x="12" y="18" width="7" height="1.5" rx=".75"/>
+    </g>
+    </g>
+  </g>
+  <text x="68" y="29" font-size="16" font-weight="700" fill="#ffffff">Hostiwo.pl</text>
+  <text x="68" y="47" font-size="12.5" fill="#8fa3bf">hosting, który polecam</text>
+</svg>

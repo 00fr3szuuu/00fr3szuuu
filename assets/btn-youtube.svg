@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="64" viewBox="0 0 230 64" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1424"/>
+      <stop offset="1" stop-color="#0d1b33"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF3B3B" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FF3B3B" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.15" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#FF3B3B" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF3B3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="url(#glow)"/>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+  <g transform="translate(18,14)">
+    <rect width="36" height="36" rx="10" fill="#FF3B3B" fill-opacity="0.14"/>
+    <g transform="translate(6,6)">
+    <path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+    </g>
+  </g>
+  <text x="68" y="29" font-size="16" font-weight="700" fill="#ffffff">YouTube</text>
+  <text x="68" y="47" font-size="12.5" fill="#8fa3bf">@00fr3szuu</text>
+</svg>
