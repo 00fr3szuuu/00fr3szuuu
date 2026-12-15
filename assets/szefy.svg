@@ -18,6 +18,7 @@
     <clipPath id="round"><rect width="1000" height="250" rx="22"/></clipPath>
     <style>
       .blink { animation: blink 1.6s ease-in-out infinite; }
+      .glowchip { animation: blink 2.4s ease-in-out infinite; }
       @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
     </style>
   </defs>
@@ -32,7 +33,7 @@
 
   <text x="44" y="66" font-size="15" font-weight="700" letter-spacing="4" fill="#FFC58B">SERWER, NA KTÓRYM PRACUJĘ</text>
   <text x="42" y="118" font-size="46" font-weight="800" fill="#ffffff">Szefy<tspan fill="url(#gold)">.pl</tspan></text>
-  <text x="44" y="154" font-size="18" fill="#e3d2c2">Tworzę pluginy i systemy dla całej sieci Szefy.pl</text>
+  <text x="44" y="154" font-size="18" fill="#e3d2c2">Pluginy, tekstury, modele i design całego serwera</text>
   <g transform="translate(44,174)">
     <g transform="translate(0,0)">
       <rect width="76" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
@@ -40,9 +41,15 @@
     </g><g transform="translate(86,0)">
       <rect width="103" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
       <text x="51.5" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">Lifesteal</text>
-    </g><g transform="translate(199,0)">
+    </g><g transform="translate(199,-3)">
+      <rect class="glowchip" width="84" height="36" rx="18" fill="url(#gold)"/>
+      <text x="42.0" y="24" text-anchor="middle" font-size="15.5" font-weight="800" fill="#2a1406">★ RFSMP</text>
+    </g><g transform="translate(293,0)">
       <rect width="76" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
       <text x="38.0" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">BoxPvP</text>
+    </g><g transform="translate(379,0)">
+      <rect width="94" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
+      <text x="47.0" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">SpearPvP</text>
     </g>
   </g>
 
