@@ -9,6 +9,12 @@
 <a href="https://www.youtube.com/@00fr3szuu"><img src="./assets/btn-youtube.svg" height="46" alt="YouTube" /></a>
 <a href="https://hostiwo.pl/r/freszu"><img src="./assets/btn-hostiwo.svg" height="46" alt="Hostiwo.pl" /></a>
 
+<br>
+
+<img src="https://hits.sh/github.com/00fr3szuuu.svg?style=for-the-badge&label=Odwiedziny%20profilu&color=00b4ff&labelColor=0b1424&extraCount=4204" alt="Odwiedziny profilu" />
+<a href="https://wakatime.com/@b665d1c4-43b1-4b9a-8376-b43adb7f7691"><img src="https://img.shields.io/wakatime/user/b665d1c4-43b1-4b9a-8376-b43adb7f7691?style=for-the-badge&label=Czas%20kodowania&labelColor=0b1424&color=2f80ff&logo=wakatime&logoColor=white" alt="Czas kodowania WakaTime" /></a>
+<a href="https://github.com/00fr3szuuu?tab=followers"><img src="https://img.shields.io/github/followers/00fr3szuuu?style=for-the-badge&label=Obserwuj%C4%85cy&labelColor=0b1424&color=00d4ff&logo=github&logoColor=white" alt="Obserwujący" /></a>
+
 </div>
 
 <br>
