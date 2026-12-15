@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140c06"/>
+      <stop offset="1" stop-color="#2a170a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB25B"/>
+      <stop offset="1" stop-color="#FFE0A3"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#FF9F3A" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FF9F3A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFC58B" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="round"><rect width="1000" height="250" rx="22"/></clipPath>
+    <style>
+      .blink { animation: blink 1.6s ease-in-out infinite; }
+      @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="250" fill="url(#bg)"/>
+    <rect width="1000" height="250" fill="url(#dots)"/>
+    <circle cx="880" cy="40" r="260" fill="url(#glow)"/>
+    <rect width="6" height="250" fill="url(#gold)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="248.5" rx="21.5" fill="none" stroke="#FFC58B" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <text x="44" y="66" font-size="15" font-weight="700" letter-spacing="4" fill="#FFC58B">SERWER, NA KTÓRYM PRACUJĘ</text>
+  <text x="42" y="118" font-size="46" font-weight="800" fill="#ffffff">Szefy<tspan fill="url(#gold)">.pl</tspan></text>
+  <text x="44" y="154" font-size="18" fill="#e3d2c2">Tworzę pluginy i systemy dla całej sieci Szefy.pl</text>
+  <g transform="translate(44,174)">
+    <g transform="translate(0,0)">
+      <rect width="76" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
+      <text x="38.0" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">SkyPvP</text>
+    </g><g transform="translate(86,0)">
+      <rect width="103" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
+      <text x="51.5" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">Lifesteal</text>
+    </g><g transform="translate(199,0)">
+      <rect width="76" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
+      <text x="38.0" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">BoxPvP</text>
+    </g>
+  </g>
+
+  <g transform="translate(600,40)">
+    <rect width="360" height="110" rx="18" fill="#3a2410" fill-opacity="0.55" stroke="#FFC58B" stroke-opacity="0.45"/>
+    <circle class="blink" cx="28" cy="32" r="6" fill="#76FC76"/>
+    <text x="44" y="37" font-size="14" font-weight="700" letter-spacing="2" fill="#c9b6a3">ADRES SERWERA</text>
+    <text x="24" y="86" font-size="38" font-weight="800" fill="url(#gold)">szefy.pl</text>
+  </g>
+
+  <g transform="translate(600,166)">
+    <rect width="360" height="44" rx="22" fill="url(#gold)"/>
+    <text x="180" y="28" text-anchor="middle" font-size="16" font-weight="800" fill="#2a1406">Zapraszam do gry na serwerze!</text>
+  </g>
+</svg>
