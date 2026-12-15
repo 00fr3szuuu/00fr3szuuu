@@ -43,12 +43,12 @@
       <rect width="103" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
       <text x="51.5" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">Lifesteal</text>
     </g><g transform="translate(199,-3)">
-      <rect class="glowchip" width="84" height="36" rx="18" fill="url(#gold)"/>
-      <text x="42.0" y="24" text-anchor="middle" font-size="15.5" font-weight="800" fill="#2a1406">★ RFSMP</text>
-    </g><g transform="translate(293,0)">
+      <rect class="glowchip" width="114" height="36" rx="18" fill="url(#gold)"/>
+      <text x="57.0" y="24" text-anchor="middle" font-size="15.5" font-weight="800" fill="#2a1406">★ EarthSMP</text>
+    </g><g transform="translate(323,0)">
       <rect width="76" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
       <text x="38.0" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">BoxPvP</text>
-    </g><g transform="translate(379,0)">
+    </g><g transform="translate(409,0)">
       <rect width="94" height="30" rx="15" fill="#3a2410" fill-opacity="0.6" stroke="#FFC58B" stroke-opacity="0.5"/>
       <text x="47.0" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFE0C2">SpearPvP</text>
     </g>
