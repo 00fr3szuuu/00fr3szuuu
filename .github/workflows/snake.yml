@@ -1,8 +1,8 @@
-name: Generate Snake Animation
+name: Generate Snake and Stats
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -13,6 +13,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
@@ -20,6 +23,12 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#0066ff&color_dots=#ebedf0,#b6d8ff,#6fb2ff,#2f80ff,#0055d4
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#00d4ff&color_dots=#161b22,#0c2d5a,#11509e,#1e7bff,#00d4ff
+
+      - name: Generate Stats
+        run: python3 .github/scripts/stats.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONIOENCODING: utf-8
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
