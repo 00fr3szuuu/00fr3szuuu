@@ -18,7 +18,8 @@
     <clipPath id="round"><rect width="1000" height="250" rx="22"/></clipPath>
     <style>
       .blink { animation: blink 1.6s ease-in-out infinite; }
-      .glowchip { animation: blink 2.4s ease-in-out infinite; }
+      .glowchip { animation: soft 2.4s ease-in-out infinite; }
+      @keyframes soft { 0%,100% { opacity: 1; } 50% { opacity: 0.8; } }
       @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
     </style>
   </defs>
