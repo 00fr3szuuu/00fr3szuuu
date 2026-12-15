@@ -42,10 +42,10 @@ public class Freszu {
 
 ## 🎮 Serwer, na którym pracuję
 
-<a href="https://szefy.pl"><img src="./assets/szefy.svg" width="100%" alt="Szefy.pl - serwer, na którym pracuję. Tryby SkyPvP, Lifesteal, RFSMP, BoxPvP i SpearPvP. Pluginy, tekstury, modele i design całego serwera. IP: szefy.pl. Zapraszam do gry!" /></a>
+<a href="https://szefy.pl"><img src="./assets/szefy.svg?v=2" width="100%" alt="Szefy.pl - serwer, na którym pracuję. Tryby SkyPvP, Lifesteal, RFSMP, BoxPvP i SpearPvP. Pluginy, tekstury, modele i design całego serwera. IP: szefy.pl. Zapraszam do gry!" /></a>
 
 <p align="center">
-  Wbijaj na <b>szefy.pl</b> i zagraj na trybach, które programuję i projektuję od A do Z 🔥&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://szefy.pl"><b>www.szefy.pl</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://dc.szefy.pl"><b>dc.szefy.pl</b></a>
+  Wbijaj na <b>szefy.pl</b> i zagraj na trybach, które tworzę od A do Z 🔥&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://szefy.pl"><b>www.szefy.pl</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://dc.szefy.pl"><b>dc.szefy.pl</b></a>
 </p>
 
 <br>
