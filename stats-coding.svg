@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="64" viewBox="0 0 230 64" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1424"/>
+      <stop offset="1" stop-color="#0d1b33"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A39AFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#A39AFF" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.15" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#A39AFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#A39AFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="url(#glow)"/>
+  <rect x="1" y="1" width="228" height="62" rx="16" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+  <g transform="translate(18,14)">
+    <rect width="36" height="36" rx="10" fill="#A39AFF" fill-opacity="0.14"/>
+    <g transform="translate(6,6)">
+      <path fill="#A39AFF" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 2.824a9.176 9.176 0 1 1 0 18.352 9.176 9.176 0 0 1 0-18.352zm5.097 5.058c-.327 0-.61.19-.764.45-1.025 1.463-2.21 3.162-3.288 4.706l-.387-.636a.897.897 0 0 0-.759-.439.901.901 0 0 0-.788.492l-.357.581-1.992-2.943a.897.897 0 0 0-.761-.446c-.514 0-.903.452-.903.96a1 1 0 0 0 .207.61l2.719 3.96c.152.272.44.47.776.47a.91.91 0 0 0 .787-.483c.046-.071.23-.368.314-.504l.324.52c-.035-.047.076.113.087.13.024.031.054.059.078.085.019.019.04.036.058.052.036.033.08.056.115.08.025.016.052.028.076.04.029.015.06.024.088.035.058.025.122.027.18.04.031.004.064.003.092.005.29 0 .546-.149.707-.36 1.4-2 2.842-4.055 4.099-5.849A.995.995 0 0 0 18 8.842c0-.508-.389-.96-.903-.96"/>
+    </g>
+  </g>
+  <text x="68" y="30" font-size="19" font-weight="800" fill="#ffffff">2 472 h</text>
+  <text x="68" y="48" font-size="12.5" fill="#8fa3bf">czasu kodowania</text>
+</svg>
